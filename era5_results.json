@@ -1,0 +1,500 @@
+{
+  "cc": {
+    "ratio": 83.31685738145214,
+    "bytes": 398763,
+    "original": 33223680,
+    "mae": 0.0004036359759063404,
+    "passed": true,
+    "requirements": [
+      "MaxPointwiseRelativeErrorBound(1.0%)",
+      "DataLimits(minimum=0.0, maximum=1.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "e706365531a1b71fe8cff28b9d7fe4210fbe2f8e6778bafc6b17c385eb62c35c"
+  },
+  "ciwc": {
+    "ratio": 107.88345201796344,
+    "bytes": 307959,
+    "original": 33223680,
+    "mae": 7.1189936554253324e-09,
+    "passed": true,
+    "requirements": [
+      "MaxPointwiseRelativeErrorBound(1.0%)",
+      "DataLimits(minimum=0.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "7a14b82f7e2657c4a15b1b4fcca5d5363b8e77d91ee991d7c4db10328e18f233"
+  },
+  "clwc": {
+    "ratio": 76.17489395850052,
+    "bytes": 436150,
+    "original": 33223680,
+    "mae": 3.4861355884487746e-08,
+    "passed": true,
+    "requirements": [
+      "MaxPointwiseRelativeErrorBound(1.0%)",
+      "DataLimits(minimum=0.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "ba2bfa70c7160277d10c54debb799d95f166703e0dc14503063db451d2a42de4"
+  },
+  "crwc": {
+    "ratio": 95.89553681986509,
+    "bytes": 346457,
+    "original": 33223680,
+    "mae": 6.022058642044659e-09,
+    "passed": true,
+    "requirements": [
+      "MaxPointwiseRelativeErrorBound(1.0%)",
+      "DataLimits(minimum=0.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "1cce4fce1772999a588cb84a69f59c175440f8c6277b1dd0c0b883b855a55f09"
+  },
+  "cswc": {
+    "ratio": 103.4854086784801,
+    "bytes": 321047,
+    "original": 33223680,
+    "mae": 2.0364725465403622e-08,
+    "passed": true,
+    "requirements": [
+      "MaxPointwiseRelativeErrorBound(1.0%)",
+      "DataLimits(minimum=0.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "2aa971da055671cb3bc037b115203fa3533621b64efd9b4ae0537246b83b0098"
+  },
+  "avg_ishf": {
+    "ratio": 18.951734901327274,
+    "bytes": 438267,
+    "original": 8305920,
+    "mae": 0.09980221253173531,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.1)"
+    ],
+    "changed_nan": 0,
+    "sha256": "0436a6da1f059f1497fad31c559d1d5ff24527e1d95cf065a7ea2a90615c7523"
+  },
+  "avg_sdlwrf": {
+    "ratio": 23.67478636620168,
+    "bytes": 350834,
+    "original": 8305920,
+    "mae": 0.09960484293879256,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.1)"
+    ],
+    "changed_nan": 0,
+    "sha256": "12cc321af4c2ddf8d7e4dfefc6f818f409669749a979defed897918b96af1f3c"
+  },
+  "avg_slhtf": {
+    "ratio": 16.700754818654516,
+    "bytes": 497338,
+    "original": 8305920,
+    "mae": 0.09984323487444313,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.1)"
+    ],
+    "changed_nan": 0,
+    "sha256": "4feeb9956fb867ab2e8c56cf8621657bbe87c3821a332faafe2f1b8399cee9b5"
+  },
+  "avg_snlwrf": {
+    "ratio": 20.656662372480067,
+    "bytes": 402094,
+    "original": 8305920,
+    "mae": 0.099989293676324,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.1)"
+    ],
+    "changed_nan": 0,
+    "sha256": "088e03ea9d742d0a98b7dd674ead4fdccac0752ea77b99c4591f8e7ac44f955f"
+  },
+  "avg_tnlwrf": {
+    "ratio": 26.763850087484414,
+    "bytes": 310341,
+    "original": 8305920,
+    "mae": 0.09998378677194747,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.1)"
+    ],
+    "changed_nan": 0,
+    "sha256": "554170728208ce5c8ce672d32e34de52fdd6b4256403e0d0a928e4e3d5782ced"
+  },
+  "blh": {
+    "ratio": 38.497712640961105,
+    "bytes": 215751,
+    "original": 8305920,
+    "mae": 4.93627066082554,
+    "passed": true,
+    "requirements": [
+      "MaxPointwiseAbsoluteErrorBound(10.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "ce1d1a4358c4b3d6d27d8fb29d162b4dbcafdd5bd2598369dbb07eeb1a0fdb06"
+  },
+  "dl": {
+    "ratio": 9.991351010632604,
+    "bytes": 831311,
+    "original": 8305920,
+    "mae": 0.0999346371176303,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.1)"
+    ],
+    "changed_nan": 0,
+    "sha256": "ab81e5ebfb57bab41ea698647fc89706d754bbb7a25799533b23d1368c330439"
+  },
+  "dwi": {
+    "ratio": 21.917299969432822,
+    "bytes": 94873,
+    "original": 2079360,
+    "mae": 0.09935841743663881,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.1)"
+    ],
+    "changed_nan": 0,
+    "sha256": "4e8f2accb871f942336a2c08daa0cfcf684bcc074797a7806e4c225ad1d8bc00"
+  },
+  "dwww": {
+    "ratio": 51.75240797431494,
+    "bytes": 40179,
+    "original": 2079360,
+    "mae": 0.009998787816201888,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)",
+      "DataLimits(minimum=0.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "a3f61319e01924aadb11b5db74881640074be78cf00e01a1c08773e8df1f7338"
+  },
+  "hmax": {
+    "ratio": 57.88380703170671,
+    "bytes": 35923,
+    "original": 2079360,
+    "mae": 0.009977800779901201,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)"
+    ],
+    "changed_nan": 0,
+    "sha256": "1b08577cd761f050f2bda8e00abe487012f87d44648e1f4dcc1c8b867ac73e5c"
+  },
+  "ishf": {
+    "ratio": 19.426962244998197,
+    "bytes": 427546,
+    "original": 8305920,
+    "mae": 0.09985545188983116,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.1)"
+    ],
+    "changed_nan": 0,
+    "sha256": "159ee72313de46ec74ea773a75cbbcfbb1bbecc7999026f7fe1b737899aa95c0"
+  },
+  "lspf": {
+    "ratio": 23.535518970842425,
+    "bytes": 352910,
+    "original": 8305920,
+    "mae": 6.363609443968791,
+    "passed": true,
+    "requirements": [
+      "MaxPointwiseRelativeErrorBound(1.0%)",
+      "DataLimits(minimum=0.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "bebb35316094d49736842519189b2d99d9a161a5588d6abe0a9f8c97a202c905"
+  },
+  "mdts": {
+    "ratio": 30.224134422512282,
+    "bytes": 68798,
+    "original": 2079360,
+    "mae": 0.09989441469540095,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.1)"
+    ],
+    "changed_nan": 0,
+    "sha256": "8f2c2ea42f0090e958d65377bf99c5f5055d48328468e9c8f11c6de02ddde540"
+  },
+  "mp1": {
+    "ratio": 50.05440277309711,
+    "bytes": 41542,
+    "original": 2079360,
+    "mae": 0.009931519274136857,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)"
+    ],
+    "changed_nan": 0,
+    "sha256": "198e50eb7e18b9a45141df77563ecf2ed4d7b3876db000801576991cc06eb704"
+  },
+  "mp2": {
+    "ratio": 48.140019447145434,
+    "bytes": 43194,
+    "original": 2079360,
+    "mae": 0.009995346594561305,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)"
+    ],
+    "changed_nan": 0,
+    "sha256": "77d7c13aea384b11284c42bb595ab1d2ff1e1a852df2ad97e4f83e5c4f63d390"
+  },
+  "mpts": {
+    "ratio": 47.05073086844368,
+    "bytes": 44194,
+    "original": 2079360,
+    "mae": 0.009983698941012562,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)"
+    ],
+    "changed_nan": 0,
+    "sha256": "9bec73c38790c8071d3182258508cf19c082f574876cce21b7bc6682580112c6"
+  },
+  "mpww": {
+    "ratio": 31.384197419062712,
+    "bytes": 66255,
+    "original": 2079360,
+    "mae": 0.009988700317436039,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)"
+    ],
+    "changed_nan": 0,
+    "sha256": "3c15b7309a8c41c96b3883077f22a1e22b362d131157bf4963a7a00fd4bb5555"
+  },
+  "mwd": {
+    "ratio": 35.44585172936945,
+    "bytes": 58663,
+    "original": 2079360,
+    "mae": 0.09972741205724645,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.1)"
+    ],
+    "changed_nan": 0,
+    "sha256": "70dba676d8ca67085ccae9770188cedad8bad455dd964eafd72323cf7135857c"
+  },
+  "mwp": {
+    "ratio": 54.287131556274964,
+    "bytes": 38303,
+    "original": 2079360,
+    "mae": 0.009990521814894335,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)"
+    ],
+    "changed_nan": 0,
+    "sha256": "7bfd37331462639eeaa6ec0e236fb799b1aab5bec259df4d2bedcbfffa4a0403"
+  },
+  "p1ps": {
+    "ratio": 44.26053639846743,
+    "bytes": 46980,
+    "original": 2079360,
+    "mae": 0.009978021704069627,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)"
+    ],
+    "changed_nan": 0,
+    "sha256": "c883d7051ca8ab81bb05679cdfafba5fa5d2f3bde7516944e1236f2b80eddf4d"
+  },
+  "p2ps": {
+    "ratio": 42.20508240643014,
+    "bytes": 49268,
+    "original": 2079360,
+    "mae": 0.009979426391622135,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)"
+    ],
+    "changed_nan": 0,
+    "sha256": "7ec1934fd638ae89307687708b87bda84301546f82ded4ac30169c7a5fc14b12"
+  },
+  "p2ww": {
+    "ratio": 36.580113996200126,
+    "bytes": 56844,
+    "original": 2079360,
+    "mae": 0.009660791384046942,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)",
+      "DataLimits(minimum=0.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "febb97b9aa8d31fd907701c83b4f92736a0a505783f97c50ddc4ce5f519b5cd0"
+  },
+  "ptype": {
+    "ratio": 283.37211285865374,
+    "bytes": 29311,
+    "original": 8305920,
+    "mae": 0.0,
+    "passed": true,
+    "requirements": [
+      "True",
+      "Lossless",
+      "all(DataLimits(minimum=0, maximum=14) and MissingValue(255))"
+    ],
+    "changed_nan": 0,
+    "sha256": "e6a1a5d7765836397033d2009d02e88c8a1ac266ed2870cf5e62edc336351702"
+  },
+  "sdfor": {
+    "ratio": 66.19317819572841,
+    "bytes": 125480,
+    "original": 8305920,
+    "mae": 0.35366666941734864,
+    "passed": true,
+    "requirements": [
+      "MaxPointwiseRelativeErrorBound(5.0%)",
+      "DataLimits(minimum=0.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "2cac89386f41f542d52f1463d4317f1518d7e778859cf6de5cdea2bfd1ebc193"
+  },
+  "shts": {
+    "ratio": 64.38245038238846,
+    "bytes": 32297,
+    "original": 2079360,
+    "mae": 0.009983864835530822,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)",
+      "DataLimits(minimum=0.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "1acc01f3248765b3cb9cc26522c1592e76950eb1f0f27ebba6c4f95422480ed3"
+  },
+  "shww": {
+    "ratio": 48.29767960420877,
+    "bytes": 43053,
+    "original": 2079360,
+    "mae": 0.00968781731032779,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)"
+    ],
+    "changed_nan": 0,
+    "sha256": "b3ad2c4958af606e7b269eb29fa4df1d0ef65a9a6f3c52289dfafc1dd634b249"
+  },
+  "slhf": {
+    "ratio": 23.805677763288003,
+    "bytes": 348905,
+    "original": 8305920,
+    "mae": 996.359629484537,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(1000.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "b85c55e829ca5a934e0eb122d1e356aa409cdd70bd1e23593c97e23d30795312"
+  },
+  "slt": {
+    "ratio": 417.6977621322605,
+    "bytes": 19885,
+    "original": 8305920,
+    "mae": 0.0,
+    "passed": true,
+    "requirements": [
+      "True",
+      "Lossless",
+      "all(DataLimits(minimum=0, maximum=11) and MissingValue(255))"
+    ],
+    "changed_nan": 0,
+    "sha256": "fdf1fb5bad4b42bf48598d5cc735c0966940b0f088d4bb08908f454da6fd6fd4"
+  },
+  "sshf": {
+    "ratio": 28.36876332040002,
+    "bytes": 292784,
+    "original": 8305920,
+    "mae": 998.5085892240755,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(1000.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "a600a36b88dcbad05203227b0b8b38d3e2ff6a782d222b46afc13bbc692aa833"
+  },
+  "sst": {
+    "ratio": 29.948834811078218,
+    "bytes": 277337,
+    "original": 8305920,
+    "mae": 0.004798125634760841,
+    "passed": true,
+    "requirements": [
+      "MaxPointwiseAbsoluteErrorBound(0.01)"
+    ],
+    "changed_nan": 0,
+    "sha256": "016a89ee903cef602f10fc3f0c4ee9845a85bff6863282d197de46a2aacac240"
+  },
+  "swh": {
+    "ratio": 82.10052513128282,
+    "bytes": 25327,
+    "original": 2079360,
+    "mae": 0.009954986541047374,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)"
+    ],
+    "changed_nan": 0,
+    "sha256": "67ca685e44e73c637775274ae43b603c6f9e148e89304533fba110bf0c80ff33"
+  },
+  "tmax": {
+    "ratio": 52.32542338760412,
+    "bytes": 39739,
+    "original": 2079360,
+    "mae": 0.009999282079104343,
+    "passed": true,
+    "requirements": [
+      "MeanAbsoluteErrorBound(0.01)"
+    ],
+    "changed_nan": 0,
+    "sha256": "4bbcd640f4ea7cd9d06b87cbd7d5c96e434bba28fe938619a41f0d45718f2cf4"
+  },
+  "tvh": {
+    "ratio": 529.2754731408909,
+    "bytes": 15693,
+    "original": 8305920,
+    "mae": 0.0,
+    "passed": true,
+    "requirements": [
+      "True",
+      "Lossless",
+      "DataLimits(minimum=0, maximum=20)"
+    ],
+    "changed_nan": 0,
+    "sha256": "59309b11f0dac33da32ed778980669388557d5edcd455de1f2547467660aa87f"
+  },
+  "tvl": {
+    "ratio": 395.5011666111138,
+    "bytes": 21001,
+    "original": 8305920,
+    "mae": 0.0,
+    "passed": true,
+    "requirements": [
+      "True",
+      "Lossless",
+      "DataLimits(minimum=0, maximum=20)"
+    ],
+    "changed_nan": 0,
+    "sha256": "9a3b4509e9ef0edec0c647a9004703bfa8cc916cf3ce4ce09e1c3d40d2d8f46d"
+  },
+  "z": {
+    "ratio": 33.03708653524892,
+    "bytes": 251412,
+    "original": 8305920,
+    "mae": 4.215705483914102,
+    "passed": true,
+    "requirements": [
+      "MaxPointwiseAbsoluteErrorBound(10.0)"
+    ],
+    "changed_nan": 0,
+    "sha256": "28408a7e29a20d617baa7a94567195c4275217fbb2f3deacd5eac85885f63bed"
+  }
+}

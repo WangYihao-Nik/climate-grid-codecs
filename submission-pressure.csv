@@ -1,0 +1,21 @@
+Author,Compression,Decompression Throughput (GB/s),Variable,Default/all timestep(s),Config Short,Version of compression-recommendations,Configuration,"[opt] Throughput Compression [GB/s], measured relative to the original size","[opt] Throughput Decompression [GB/s], measured relative to the original size",Codec (paste into the notebook's compressor cell)
+Yihao WANG,83.31685738,,cc,default,Bounded cloud-fraction palette + context mixing,0.1.0b2,{'id': 'yihao.cloud_fraction.v1'},,,"from numcodecs import get_codec, register_codec
+from cloudfraction import CloudFraction
+register_codec(CloudFraction)
+codec = get_codec({'id': 'yihao.cloud_fraction.v1'})"
+Yihao WANG,107.88345202,,ciwc,default,Binary layer scaling + relative-error palettes,0.1.0b2,{'id': 'yihao.scaled_cloud.v1'},,,"from numcodecs import get_codec, register_codec
+from scaledcloud import ScaledCloud
+register_codec(ScaledCloud)
+codec = get_codec({'id': 'yihao.scaled_cloud.v1'})"
+Yihao WANG,76.17489396,,clwc,default,Binary layer scaling + relative-error palettes,0.1.0b2,{'id': 'yihao.scaled_cloud.v1'},,,"from numcodecs import get_codec, register_codec
+from scaledcloud import ScaledCloud
+register_codec(ScaledCloud)
+codec = get_codec({'id': 'yihao.scaled_cloud.v1'})"
+Yihao WANG,95.89553682,,crwc,default,Binary layer scaling + relative-error palettes,0.1.0b2,{'id': 'yihao.scaled_cloud.v1'},,,"from numcodecs import get_codec, register_codec
+from scaledcloud import ScaledCloud
+register_codec(ScaledCloud)
+codec = get_codec({'id': 'yihao.scaled_cloud.v1'})"
+Yihao WANG,103.48540868,,cswc,default,Binary layer scaling + relative-error palettes,0.1.0b2,{'id': 'yihao.scaled_cloud.v1'},,,"from numcodecs import get_codec, register_codec
+from scaledcloud import ScaledCloud
+register_codec(ScaledCloud)
+codec = get_codec({'id': 'yihao.scaled_cloud.v1'})"

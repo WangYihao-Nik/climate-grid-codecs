@@ -1,0 +1,141 @@
+Author,Compression,Variable,Default/all timestep(s),Config Short,Version of compression-recommendations,Configuration,"[opt] Throughput Compression [GB/s], measured relative to the original size","[opt] Throughput Decompression [GB/s], measured relative to the original size",Codec (paste into the notebook's compressor cell)
+Yihao WANG,18.95173490,avg_ishf,default,Gradient prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.surface_grid.v1', 'step': 0.398, 'deadzone': 0.5, 'nonnegative': False}",,,"from numcodecs import get_codec, register_codec
+from surfacegrid import SurfaceGrid
+register_codec(SurfaceGrid)
+codec = get_codec({'id': 'yihao.surface_grid.v1', 'step': 0.398, 'deadzone': 0.5, 'nonnegative': False})"
+Yihao WANG,23.67478637,avg_sdlwrf,default,Gradient prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.surface_grid.v1', 'step': 0.398, 'deadzone': 0.5, 'nonnegative': True}",,,"from numcodecs import get_codec, register_codec
+from surfacegrid import SurfaceGrid
+register_codec(SurfaceGrid)
+codec = get_codec({'id': 'yihao.surface_grid.v1', 'step': 0.398, 'deadzone': 0.5, 'nonnegative': True})"
+Yihao WANG,16.70075482,avg_slhtf,default,Gradient prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.surface_grid.v1', 'step': 0.4052128572950655, 'deadzone': 0.5, 'nonnegative': False}",,,"from numcodecs import get_codec, register_codec
+from surfacegrid import SurfaceGrid
+register_codec(SurfaceGrid)
+codec = get_codec({'id': 'yihao.surface_grid.v1', 'step': 0.4052128572950655, 'deadzone': 0.5, 'nonnegative': False})"
+Yihao WANG,20.65666237,avg_snlwrf,default,Gradient prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.surface_grid.v1', 'step': 0.398, 'deadzone': 0.5, 'nonnegative': False}",,,"from numcodecs import get_codec, register_codec
+from surfacegrid import SurfaceGrid
+register_codec(SurfaceGrid)
+codec = get_codec({'id': 'yihao.surface_grid.v1', 'step': 0.398, 'deadzone': 0.5, 'nonnegative': False})"
+Yihao WANG,26.76385009,avg_tnlwrf,default,Gradient prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.surface_grid.v1', 'step': 0.3706266046314824, 'deadzone': 0.6, 'nonnegative': False}",,,"from numcodecs import get_codec, register_codec
+from surfacegrid import SurfaceGrid
+register_codec(SurfaceGrid)
+codec = get_codec({'id': 'yihao.surface_grid.v1', 'step': 0.3706266046314824, 'deadzone': 0.6, 'nonnegative': False})"
+Yihao WANG,38.49771264,blh,default,Gradient prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.surface_grid.v1', 'step': 19.9999, 'deadzone': 0.5, 'nonnegative': True}",,,"from numcodecs import get_codec, register_codec
+from surfacegrid import SurfaceGrid
+register_codec(SurfaceGrid)
+codec = get_codec({'id': 'yihao.surface_grid.v1', 'step': 19.9999, 'deadzone': 0.5, 'nonnegative': True})"
+Yihao WANG,9.99135101,dl,default,Gradient prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.surface_grid.v1', 'step': 0.39863174199259144, 'deadzone': 0.5, 'nonnegative': True}",,,"from numcodecs import get_codec, register_codec
+from surfacegrid import SurfaceGrid
+register_codec(SurfaceGrid)
+codec = get_codec({'id': 'yihao.surface_grid.v1', 'step': 0.39863174199259144, 'deadzone': 0.5, 'nonnegative': True})"
+Yihao WANG,21.91729997,dwi,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.39892270205316865, 'deadzone': 0.5}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.39892270205316865, 'deadzone': 0.5})"
+Yihao WANG,51.75240797,dwww,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.036104173492213766, 'deadzone': 0.65}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.036104173492213766, 'deadzone': 0.65})"
+Yihao WANG,57.88380703,hmax,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.03512105290367538, 'deadzone': 0.65}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.03512105290367538, 'deadzone': 0.65})"
+Yihao WANG,19.42696224,ishf,default,Gradient prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.surface_grid.v1', 'step': 0.398, 'deadzone': 0.5, 'nonnegative': False}",,,"from numcodecs import get_codec, register_codec
+from surfacegrid import SurfaceGrid
+register_codec(SurfaceGrid)
+codec = get_codec({'id': 'yihao.surface_grid.v1', 'step': 0.398, 'deadzone': 0.5, 'nonnegative': False})"
+Yihao WANG,23.53551897,lspf,default,Relative intervals + spatial rank prediction,0.1.0b2,"{'id': 'yihao.relative_grid.v1', 'relative': 0.009999999899999999}",,,"from numcodecs import get_codec, register_codec
+from relativegrid import RelativeGrid
+register_codec(RelativeGrid)
+codec = get_codec({'id': 'yihao.relative_grid.v1', 'relative': 0.009999999899999999})"
+Yihao WANG,30.22413442,mdts,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.4, 'deadzone': 0.5}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.4, 'deadzone': 0.5})"
+Yihao WANG,50.05440277,mp1,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.0353145410340866, 'deadzone': 0.65}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.0353145410340866, 'deadzone': 0.65})"
+Yihao WANG,48.14001945,mp2,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.035610106225478756, 'deadzone': 0.65}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.035610106225478756, 'deadzone': 0.65})"
+Yihao WANG,47.05073087,mpts,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.035739252162476344, 'deadzone': 0.65}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.035739252162476344, 'deadzone': 0.65})"
+Yihao WANG,31.38419742,mpww,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.037583794137232736, 'deadzone': 0.65}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.037583794137232736, 'deadzone': 0.65})"
+Yihao WANG,35.44585173,mwd,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.39822598373409557, 'deadzone': 0.5}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.39822598373409557, 'deadzone': 0.5})"
+Yihao WANG,54.28713156,mwp,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.035025938434922736, 'deadzone': 0.65}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.035025938434922736, 'deadzone': 0.65})"
+Yihao WANG,44.26053640,p1ps,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.035948406382302, 'deadzone': 0.65}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.035948406382302, 'deadzone': 0.65})"
+Yihao WANG,42.20508241,p2ps,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.03619118527125951, 'deadzone': 0.65}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.03619118527125951, 'deadzone': 0.65})"
+Yihao WANG,36.58011400,p2ww,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.04, 'deadzone': 0.5}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.04, 'deadzone': 0.5})"
+Yihao WANG,283.37211286,ptype,default,Lossless neighbour ranks + arithmetic coding,0.1.0b2,{'id': 'yihao.class_raster.v1'},,,"from numcodecs import get_codec, register_codec
+from classraster import ClassRaster
+register_codec(ClassRaster)
+codec = get_codec({'id': 'yihao.class_raster.v1'})"
+Yihao WANG,66.19317820,sdfor,default,Relative intervals + spatial rank prediction,0.1.0b2,"{'id': 'yihao.relative_grid.v1', 'relative': 0.0499999995}",,,"from numcodecs import get_codec, register_codec
+from relativegrid import RelativeGrid
+register_codec(RelativeGrid)
+codec = get_codec({'id': 'yihao.relative_grid.v1', 'relative': 0.0499999995})"
+Yihao WANG,64.38245038,shts,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.035618908724680286, 'deadzone': 0.65}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.035618908724680286, 'deadzone': 0.65})"
+Yihao WANG,48.29767960,shww,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.03577254136495413, 'deadzone': 0.65}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.03577254136495413, 'deadzone': 0.65})"
+Yihao WANG,23.80567776,slhf,default,Gradient prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.surface_grid.v1', 'step': 3800.821009165024, 'deadzone': 0.6, 'nonnegative': False}",,,"from numcodecs import get_codec, register_codec
+from surfacegrid import SurfaceGrid
+register_codec(SurfaceGrid)
+codec = get_codec({'id': 'yihao.surface_grid.v1', 'step': 3800.821009165024, 'deadzone': 0.6, 'nonnegative': False})"
+Yihao WANG,417.69776213,slt,default,Lossless neighbour ranks + arithmetic coding,0.1.0b2,{'id': 'yihao.class_raster.v1'},,,"from numcodecs import get_codec, register_codec
+from classraster import ClassRaster
+register_codec(ClassRaster)
+codec = get_codec({'id': 'yihao.class_raster.v1'})"
+Yihao WANG,28.36876332,sshf,default,Gradient prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.surface_grid.v1', 'step': 3693.574071444206, 'deadzone': 0.6, 'nonnegative': False}",,,"from numcodecs import get_codec, register_codec
+from surfacegrid import SurfaceGrid
+register_codec(SurfaceGrid)
+codec = get_codec({'id': 'yihao.surface_grid.v1', 'step': 3693.574071444206, 'deadzone': 0.6, 'nonnegative': False})"
+Yihao WANG,29.94883481,sst,default,Gradient prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.surface_grid.v1', 'step': 0.0199999, 'deadzone': 0.5, 'nonnegative': True}",,,"from numcodecs import get_codec, register_codec
+from surfacegrid import SurfaceGrid
+register_codec(SurfaceGrid)
+codec = get_codec({'id': 'yihao.surface_grid.v1', 'step': 0.0199999, 'deadzone': 0.5, 'nonnegative': True})"
+Yihao WANG,82.10052513,swh,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.03456530119849296, 'deadzone': 0.66}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.03456530119849296, 'deadzone': 0.66})"
+Yihao WANG,52.32542339,tmax,default,Coastal prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.coastal_grid.v1', 'step': 0.03522966071836094, 'deadzone': 0.65}",,,"from numcodecs import get_codec, register_codec
+from coastalgrid import CoastalGrid
+register_codec(CoastalGrid)
+codec = get_codec({'id': 'yihao.coastal_grid.v1', 'step': 0.03522966071836094, 'deadzone': 0.65})"
+Yihao WANG,529.27547314,tvh,default,Lossless neighbour ranks + arithmetic coding,0.1.0b2,{'id': 'yihao.class_raster.v1'},,,"from numcodecs import get_codec, register_codec
+from classraster import ClassRaster
+register_codec(ClassRaster)
+codec = get_codec({'id': 'yihao.class_raster.v1'})"
+Yihao WANG,395.50116661,tvl,default,Lossless neighbour ranks + arithmetic coding,0.1.0b2,{'id': 'yihao.class_raster.v1'},,,"from numcodecs import get_codec, register_codec
+from classraster import ClassRaster
+register_codec(ClassRaster)
+codec = get_codec({'id': 'yihao.class_raster.v1'})"
+Yihao WANG,33.03708654,z,default,Gradient prediction + adaptive arithmetic coding,0.1.0b2,"{'id': 'yihao.surface_grid.v1', 'step': 19.9999, 'deadzone': 0.5, 'nonnegative': False}",,,"from numcodecs import get_codec, register_codec
+from surfacegrid import SurfaceGrid
+register_codec(SurfaceGrid)
+codec = get_codec({'id': 'yihao.surface_grid.v1', 'step': 19.9999, 'deadzone': 0.5, 'nonnegative': False})"

@@ -2,13 +2,20 @@
 
 **Yihao WANG**
 
-These three benchmark codecs use different error criteria. Each ratio counts the complete payload, including all metadata in the packet.
+These benchmark codecs use different error criteria. Each ratio counts the complete payload, including all metadata in the packet.
 
 | Challenge | Dataset | Ratio | Violations |
 |---|---|---:|---:|
 | [Missing observations](HOAPS.md) | HOAPS satellite water vapour | 95.4630× | 0 |
 | [Pointwise relative error](RAIN.md) | Accumulated precipitation | 27.6030× | 0 |
 | [Longitude gradient](#closed-loop-gradient-coding) | NextGEMS specific humidity | 11.2674× | 0 |
+
+## ERA5
+
+The [ERA5 evaluation](ERA5.md) covers 5 pressure-level and 35 single-level variables at the default time step. Each entry passes the variable-specific requirements. The two entry tables include the Python cells for reconstructing each configuration.
+
+* [Pressure levels](submission-pressure.csv)
+* [Single levels](submission-single.csv)
 
 ## Closed-loop gradient coding
 

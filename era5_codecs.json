@@ -1,0 +1,314 @@
+{
+  "cc": {
+    "level_kind": "pressure",
+    "config": {
+      "id": "yihao.cloud_fraction.v1"
+    }
+  },
+  "ciwc": {
+    "level_kind": "pressure",
+    "config": {
+      "id": "yihao.scaled_cloud.v1"
+    }
+  },
+  "clwc": {
+    "level_kind": "pressure",
+    "config": {
+      "id": "yihao.scaled_cloud.v1"
+    }
+  },
+  "crwc": {
+    "level_kind": "pressure",
+    "config": {
+      "id": "yihao.scaled_cloud.v1"
+    }
+  },
+  "cswc": {
+    "level_kind": "pressure",
+    "config": {
+      "id": "yihao.scaled_cloud.v1"
+    }
+  },
+  "avg_ishf": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.surface_grid.v1",
+      "step": 0.398,
+      "deadzone": 0.5,
+      "nonnegative": false
+    }
+  },
+  "avg_sdlwrf": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.surface_grid.v1",
+      "step": 0.398,
+      "deadzone": 0.5,
+      "nonnegative": true
+    }
+  },
+  "avg_slhtf": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.surface_grid.v1",
+      "step": 0.4052128572950655,
+      "deadzone": 0.5,
+      "nonnegative": false
+    }
+  },
+  "avg_snlwrf": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.surface_grid.v1",
+      "step": 0.398,
+      "deadzone": 0.5,
+      "nonnegative": false
+    }
+  },
+  "avg_tnlwrf": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.surface_grid.v1",
+      "step": 0.3706266046314824,
+      "deadzone": 0.6,
+      "nonnegative": false
+    }
+  },
+  "blh": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.surface_grid.v1",
+      "step": 19.9999,
+      "deadzone": 0.5,
+      "nonnegative": true
+    }
+  },
+  "dl": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.surface_grid.v1",
+      "step": 0.39863174199259144,
+      "deadzone": 0.5,
+      "nonnegative": true
+    }
+  },
+  "dwi": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.39892270205316865,
+      "deadzone": 0.5
+    }
+  },
+  "dwww": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.036104173492213766,
+      "deadzone": 0.65
+    }
+  },
+  "hmax": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.03512105290367538,
+      "deadzone": 0.65
+    }
+  },
+  "ishf": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.surface_grid.v1",
+      "step": 0.398,
+      "deadzone": 0.5,
+      "nonnegative": false
+    }
+  },
+  "lspf": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.relative_grid.v1",
+      "relative": 0.009999999899999999
+    }
+  },
+  "mdts": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.4,
+      "deadzone": 0.5
+    }
+  },
+  "mp1": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.0353145410340866,
+      "deadzone": 0.65
+    }
+  },
+  "mp2": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.035610106225478756,
+      "deadzone": 0.65
+    }
+  },
+  "mpts": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.035739252162476344,
+      "deadzone": 0.65
+    }
+  },
+  "mpww": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.037583794137232736,
+      "deadzone": 0.65
+    }
+  },
+  "mwd": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.39822598373409557,
+      "deadzone": 0.5
+    }
+  },
+  "mwp": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.035025938434922736,
+      "deadzone": 0.65
+    }
+  },
+  "p1ps": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.035948406382302,
+      "deadzone": 0.65
+    }
+  },
+  "p2ps": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.03619118527125951,
+      "deadzone": 0.65
+    }
+  },
+  "p2ww": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.04,
+      "deadzone": 0.5
+    }
+  },
+  "ptype": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.class_raster.v1"
+    }
+  },
+  "sdfor": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.relative_grid.v1",
+      "relative": 0.0499999995
+    }
+  },
+  "shts": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.035618908724680286,
+      "deadzone": 0.65
+    }
+  },
+  "shww": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.03577254136495413,
+      "deadzone": 0.65
+    }
+  },
+  "slhf": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.surface_grid.v1",
+      "step": 3800.821009165024,
+      "deadzone": 0.6,
+      "nonnegative": false
+    }
+  },
+  "slt": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.class_raster.v1"
+    }
+  },
+  "sshf": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.surface_grid.v1",
+      "step": 3693.574071444206,
+      "deadzone": 0.6,
+      "nonnegative": false
+    }
+  },
+  "sst": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.surface_grid.v1",
+      "step": 0.0199999,
+      "deadzone": 0.5,
+      "nonnegative": true
+    }
+  },
+  "swh": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.03456530119849296,
+      "deadzone": 0.66
+    }
+  },
+  "tmax": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.coastal_grid.v1",
+      "step": 0.03522966071836094,
+      "deadzone": 0.65
+    }
+  },
+  "tvh": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.class_raster.v1"
+    }
+  },
+  "tvl": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.class_raster.v1"
+    }
+  },
+  "z": {
+    "level_kind": "single",
+    "config": {
+      "id": "yihao.surface_grid.v1",
+      "step": 19.9999,
+      "deadzone": 0.5,
+      "nonnegative": false
+    }
+  }
+}

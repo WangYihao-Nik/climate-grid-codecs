@@ -1,0 +1,4 @@
+-r requirements.txt
+compression-recommendations==0.1.0b2
+compression-requirement-checks==0.1.0b2
+eccodes==2.51.0
