@@ -1,0 +1,20 @@
+{
+  "author": "Yihao WANG",
+  "codec": {
+    "id": "yihao.cumulative_rain.v1"
+  },
+  "dataset_sha256": "8e8a4bab360c73efd980860997f767d8744999a82075bdc0d0a9995c2cc9a208",
+  "field": "tp",
+  "zeros": 55486,
+  "changed_zeros": 0,
+  "max_relative_error": 0.009999989350716526,
+  "samples": 2076480,
+  "original_bytes": 16611840,
+  "encoded_bytes": 601812,
+  "compression_ratio": 27.60303882275528,
+  "violations": 0,
+  "max_abs_field_error": 0.004989213265192749,
+  "mean_abs_field_error": 0.00012764640221898544,
+  "encode_seconds": 14.441356100025587,
+  "decode_seconds": 8.829546900000423
+}

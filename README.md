@@ -2,11 +2,12 @@
 
 **Yihao WANG**
 
-These two benchmark codecs use different error criteria. Both include the complete payload when computing the compression ratio.
+These three benchmark codecs use different error criteria. Each ratio counts the complete payload, including all metadata in the packet.
 
 | Challenge | Dataset | Ratio | Violations |
 |---|---|---:|---:|
 | [Missing observations](HOAPS.md) | HOAPS satellite water vapour | 95.4630× | 0 |
+| [Pointwise relative error](RAIN.md) | Accumulated precipitation | 27.6030× | 0 |
 | [Longitude gradient](#closed-loop-gradient-coding) | NextGEMS specific humidity | 11.2674× | 0 |
 
 ## Closed-loop gradient coding
