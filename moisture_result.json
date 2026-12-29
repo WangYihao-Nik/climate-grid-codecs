@@ -1,0 +1,19 @@
+{
+  "author": "Yihao WANG",
+  "codec": {
+    "id": "yihao.masked_moisture.v1"
+  },
+  "dataset_sha256": "316d1684d5d09f9d516e7968a02339672be6d26df9387f57624020881a0b412f",
+  "field": "wvpa",
+  "missing_values": 4432178,
+  "changed_missing_values": 0,
+  "samples": 6451200,
+  "original_bytes": 25804800,
+  "encoded_bytes": 270312,
+  "compression_ratio": 95.46302050963331,
+  "violations": 0,
+  "max_abs_field_error": 0.9999885559082031,
+  "mean_abs_field_error": 0.4679517447948456,
+  "encode_seconds": 17.35975810000673,
+  "decode_seconds": 7.135714200005168
+}

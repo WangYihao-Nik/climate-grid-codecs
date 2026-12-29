@@ -1,0 +1,6 @@
+numpy==2.4.6
+numba==0.66.0
+numcodecs==0.18.0
+xarray==2026.12.0
+h5netcdf==1.9.0
+h5py==3.16.0

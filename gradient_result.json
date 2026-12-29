@@ -1,0 +1,21 @@
+{
+  "author": "Yihao WANG",
+  "codec": {
+    "id": "yihao.loop_gradient.v1",
+    "stride": 10,
+    "spacing": 0.25,
+    "tolerance": 1e-06
+  },
+  "dataset_sha256": "9abda7f982b1fe784f12f7a941797cddae7df16f6bd46ab075808c724b40f603",
+  "field": "hus",
+  "samples": 2076480,
+  "original_bytes": 16611840,
+  "encoded_bytes": 1474322,
+  "compression_ratio": 11.26744361136848,
+  "max_abs_gradient_error": 9.999994326926064e-07,
+  "violations": 0,
+  "max_abs_field_error": 2.414240262337171e-05,
+  "mean_abs_field_error": 3.974486918603833e-06,
+  "encode_seconds": 7.119894600007683,
+  "decode_seconds": 1.4129471999767702
+}
